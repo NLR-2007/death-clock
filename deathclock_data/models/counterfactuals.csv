@@ -1,0 +1,12 @@
+Scenario,Feature,IdealValue,NewLifespan,YearsGained
+Quit smoking (→ Never),SmokingStatus,0.0,67.6,0.0
+Sleep 7.5 hrs/night,SleepHours,7.5,67.9,0.32
+Exercise 5 days/week,ExerciseDays,5.0,69.0,1.46
+Healthy BMI (22),BMI,22.0,68.1,0.5
+Low alcohol (2/week),AlcoholPerWeek,2.0,67.6,0.01
+Low sugar (40g/day),SugarGrams,40.0,67.7,0.09
+No apnea (AHI=0),AHI,0.0,67.7,0.1
+Good oxygen (98.5%),OxygenSaturation,98.5,67.5,-0.08
+Deep sleep 25%,DeepSleepPct,25.0,67.5,-0.1
+Low stress (2/10),StressLevel,2.0,67.4,-0.15
+Normal BP (115 sys),SystolicBP,115.0,67.6,0.05

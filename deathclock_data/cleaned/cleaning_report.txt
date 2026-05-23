@@ -1,0 +1,48 @@
+DEATH CLOCK — Data Cleaning Report
+==================================================
+
+Total records     : 5,000
+Total features    : 35
+Missing values    : 0
+
+Datasets merged:
+  1. NHANES  — 12 XPT files (real CDC data)
+  2. Sleep   — 6,000 person sleep health data
+  3. WHO     — saved separately (who_cleaned.csv)
+
+Columns in final dataset:
+  SEQN                           | int64      | 0 nulls
+  Age                            | int32      | 0 nulls
+  Gender                         | int64      | 0 nulls
+  EducationLevel                 | int64      | 0 nulls
+  IncomeRatio                    | float64    | 0 nulls
+  BMI                            | float64    | 0 nulls
+  Weight_kg                      | float64    | 0 nulls
+  Height_cm                      | float64    | 0 nulls
+  Waist_cm                       | float64    | 0 nulls
+  SystolicBP                     | int64      | 0 nulls
+  DiastolicBP                    | int64      | 0 nulls
+  TotalCholesterol               | int64      | 0 nulls
+  HDL_Cholesterol                | int64      | 0 nulls
+  FastingGlucose                 | int64      | 0 nulls
+  SleepHours                     | float64    | 0 nulls
+  SmokingStatus                  | int64      | 0 nulls
+  AlcoholPerWeek                 | float64    | 0 nulls
+  ExerciseDays                   | int32      | 0 nulls
+  DailyCalories                  | int64      | 0 nulls
+  SugarGrams                     | float64    | 0 nulls
+  SodiumMg                       | int64      | 0 nulls
+  ProteinGrams                   | float64    | 0 nulls
+  FeelingDepressed               | int64      | 0 nulls
+  StressLevel                    | float64    | 0 nulls
+  AHI                            | float64    | 0 nulls [SLEEP]
+  OxygenSaturation               | float64    | 0 nulls [SLEEP]
+  DeepSleepPct                   | float64    | 0 nulls [SLEEP]
+  REMSleepPct                    | float64    | 0 nulls [SLEEP]
+  SleepEfficiency                | float64    | 0 nulls [SLEEP]
+  DaytimeSleepiness              | int64      | 0 nulls [SLEEP]
+  SleepYearsLost                 | float64    | 0 nulls [SLEEP]
+  CVD_Event                      | int64      | 0 nulls [SLEEP]
+  MORTSTAT                       | int64      | 0 nulls
+  PERMTH_EXM                     | int32      | 0 nulls
+  AgeAtDeath                     | float64    | 0 nulls

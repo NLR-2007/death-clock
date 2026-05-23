@@ -1,0 +1,8 @@
+Country,Year,Life_expectancy,Adult_Mortality,Alcohol,BMI,HIV_AIDS,GDP,Schooling,Status
+India,2015,68.3,164,4.3,22.1,0.1,1613,11.7,Developing
+USA,2015,79.3,93,8.8,27.5,0.1,55805,16.3,Developed
+China,2015,76.1,85,6.7,23.0,0.1,8069,13.1,Developing
+Brazil,2015,75.0,128,8.9,26.3,0.4,8814,15.2,Developing
+Germany,2015,81.0,66,12.3,26.3,0.1,41313,16.5,Developed
+Japan,2015,83.7,54,7.2,22.9,0.1,34523,15.3,Developed
+Nigeria,2015,54.3,308,9.1,23.5,3.2,2650,9.0,Developing
